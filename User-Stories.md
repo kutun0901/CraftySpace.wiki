@@ -70,6 +70,6 @@ When logged in as a buyer, I want to be able to view the items in my shopping ca
 
 When logged in as a buyer,  I want to be able to remove items from my shopping cart or add more items to my shopping cart.
 
-## Clear shopping cart
+### Clear shopping cart
 
 When logged in as a buyer,  I want to be able to remove all items from my shopping cart in case I don't want to shop on here anymore or find similar items somewhere cheaper.
