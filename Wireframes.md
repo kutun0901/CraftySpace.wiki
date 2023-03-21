@@ -15,7 +15,7 @@
 ![Screen Shot 2023-03-20 at 9 39 12 PM](https://user-images.githubusercontent.com/113473441/226523623-31d5ed1b-fdf0-4fbc-97dd-d58aedc5bbc2.png)
 
 
-## View a listing
+## View listing
 
 ![Screen Shot 2023-03-20 at 9 19 35 PM](https://user-images.githubusercontent.com/113473441/226524900-d52215f1-a067-455f-a021-ff5e832a8ad1.png)
 
