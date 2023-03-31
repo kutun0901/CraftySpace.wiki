@@ -689,12 +689,12 @@ Change the quantity of items in shopping cart.
     * Content-Type: application/json
   * Body:
   ```json
-          {
+  {
             "user_id": 1,
             "product_id": 1,
             "quantity": 1
-          }
-          ```
+   }
+   ```
 
 * Successful Response:
   * Status Code: 201
@@ -732,5 +732,5 @@ Change the quantity of items in shopping cart.
      "user_id": 1
     }
   ]
-```
+  ```
 
