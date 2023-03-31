@@ -454,3 +454,281 @@ Return details of single product by product id
     "user_id": 1
 }
 ```
+
+### create a new listing
+Create and return a new product listing.
+
+* Require Authentication: true
+* Request
+  * Method: POST
+  * URL: /api/products/
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+  ```json
+    {
+    "name": "Phoenix wand",
+    "description": "Product Description",
+    "price": 45,
+    "quantity": 10,
+    "image_urls": ["https://i.imgur.com/G1IvGdr.jpeg"],
+    "category_id": "1"
+  }
+  ```
+
+* Successful Response
+  * Status Code: 201
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+   ```json
+    {
+    "avgRating": 0,
+    "categoryId": 1,
+    "createdAt": "Thu, 30 Mar 2023 00:00:00 GMT",
+    "description": "Product Description",
+    "id": 13,
+    "images": [
+        "https://i.imgur.com/G1IvGdr.jpeg"
+    ],
+    "name": "Phoenix wand",
+    "price": 45.0,
+    "quantity": 10,
+    "reviews": [],
+    "seller": {
+        "email": "demo@aa.io",
+        "firstName": "Demo",
+        "id": 1
+    },
+    "updatedAt": "Thu, 30 Mar 2023 00:00:00 GMT",
+    "user_id": 1
+}
+```
+
+### Update product listing
+
+Updates and returns an existing product.
+
+* Require Authentication: true
+* Require proper authorization: Current user is the owner of the product
+* Request
+  * Method: PUT
+  * URL: /api/products/:productId
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+  ```json
+  {
+    "name": "Wood wand",
+    "description": "Product Description",
+    "price": 45,
+    "quantity": 10,
+    "image_urls": ["https://i.imgur.com/G1IvGdr.jpeg"],
+    "category_id": "1"
+  }
+  ```
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+   ```json
+    {
+    "avgRating": 0,
+    "categoryId": 1,
+    "createdAt": "Thu, 30 Mar 2023 00:00:00 GMT",
+    "description": "Product Description",
+    "id": 13,
+    "images": [
+        "https://i.imgur.com/G1IvGdr.jpeg"
+    ],
+    "name": "Wood wand",
+    "price": 45.0,
+    "quantity": 10,
+    "reviews": [],
+    "seller": {
+        "email": "demo@aa.io",
+        "firstName": "Demo",
+        "id": 1
+    },
+    "updatedAt": "Thu, 30 Mar 2023 00:00:00 GMT",
+    "user_id": 1
+}
+```
+
+### Delete a product
+Delete an existing product.
+
+* Require Authentication: true
+* Require proper authorization: User must be the owner of the product.
+  * Method: DELETE
+  * URL: /api/products/:productId
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+  ```json
+  {
+    "message": "Successfully Removed",
+  }
+  ```
+
+## Shopping cart
+
+### Get all items from shopping cart
+
+* Require Authentication: True
+* Request
+  * Method: GET
+  * URL: /api/incart/current
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+  ```json
+  [
+    {
+     "id": 1,
+     "product": {
+{
+    "avgRating": 0,
+    "categoryId": 1,
+    "createdAt": "Thu, 30 Mar 2023 00:00:00 GMT",
+    "description": "Product Description",
+    "id": 13,
+    "images": [
+        "https://i.imgur.com/G1IvGdr.jpeg"
+    ],
+    "name": "Wood wand",
+    "price": 45.0,
+    "quantity": 10,
+    "reviews": [],
+    "seller": {
+        "email": "demo@aa.io",
+        "firstName": "Demo",
+        "id": 1
+    },
+    "updatedAt": "Thu, 30 Mar 2023 00:00:00 GMT",
+    "user_id": 1
+    },
+     "product_id": 1,
+     "quantity": 10,
+     "user_id": 1
+    }
+  ]
+```
+
+### Add item to shopping cart
+Create and add item to the shopping cart.
+* Requires Authentication: true
+* Request:
+  * Method: POST
+  * URL: /api/incart/current
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+  ```json
+          {
+            "user_id": 1,
+            "product_id": 1,
+            "quantity": 1
+          }
+  ```
+
+* Successful Response:
+  * Status Code: 201
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+  ```json
+     [
+    {
+     "id": 1,
+     "product": {
+{
+    "avgRating": 0,
+    "categoryId": 1,
+    "createdAt": "Thu, 30 Mar 2023 00:00:00 GMT",
+    "description": "Product Description",
+    "id": 13,
+    "images": [
+        "https://i.imgur.com/G1IvGdr.jpeg"
+    ],
+    "name": "Wood wand",
+    "price": 45.0,
+    "quantity": 10,
+    "reviews": [],
+    "seller": {
+        "email": "demo@aa.io",
+        "firstName": "Demo",
+        "id": 1
+    },
+    "updatedAt": "Thu, 30 Mar 2023 00:00:00 GMT",
+    "user_id": 1
+    },
+     "product_id": 1,
+     "quantity": 2,
+     "user_id": 1
+    }
+  ]
+
+### Update shopping cart
+Change the quantity of items in shopping cart.
+* Request:
+  * Method: PUT
+  * URL: /api/incart/current
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+  ```json
+          {
+            "user_id": 1,
+            "product_id": 1,
+            "quantity": 1
+          }
+  ```
+
+* Successful Response:
+  * Status Code: 201
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+  ```json
+     [
+    {
+     "id": 1,
+     "product": {
+{
+    "avgRating": 0,
+    "categoryId": 1,
+    "createdAt": "Thu, 30 Mar 2023 00:00:00 GMT",
+    "description": "Product Description",
+    "id": 13,
+    "images": [
+        "https://i.imgur.com/G1IvGdr.jpeg"
+    ],
+    "name": "Wood wand",
+    "price": 45.0,
+    "quantity": 10,
+    "reviews": [],
+    "seller": {
+        "email": "demo@aa.io",
+        "firstName": "Demo",
+        "id": 1
+    },
+    "updatedAt": "Thu, 30 Mar 2023 00:00:00 GMT",
+    "user_id": 1
+    },
+     "product_id": 1,
+     "quantity": 1,
+     "user_id": 1
+    }
+  ]
+
