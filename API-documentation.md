@@ -312,7 +312,7 @@ return all available product listings information.
         "updatedAt": "Thu, 30 Mar 2023 00:00:00 GMT",
         "user_id": 2
     }
-     ]
+  ]
   ```
 
 ### Get user's product listing
@@ -383,7 +383,7 @@ Returns information about all of the products owned by the current user.
         "updatedAt": "Thu, 30 Mar 2023 00:00:00 GMT",
         "user_id": 1
         }
-      ]
+    ]
     ```
 
 ### Get Single Product
@@ -401,61 +401,61 @@ Return details of single product by product id
     * Content-Type: application/json
   * Body:
   ```json
-      {
-    "avgRating": 3.0,
-    "categoryId": 2,
-    "createdAt": "Thu, 30 Mar 2023 00:00:00 GMT",
-    "description": "Until ahead sea instead.",
-    "id": 1,
-    "images": [
-        "https://i.imgur.com/G1IvGdr.jpeg",
-        "https://i.imgur.com/g29u26Y.jpeg",
-        "https://i.imgur.com/yZUUH3q.jpeg"
-    ],
-    "name": "Vine Wood Wand yes",
-    "price": 350.0,
-    "quantity": 10,
-    "reviews": [
-        {
-            "comment": "Notice beat report say.",
-            "createdAt": "Thu, 30 Mar 2023 22:16:10 GMT",
-            "id": 2,
-            "productId": 1,
-            "rating": 3,
-            "updatedAt": "Thu, 30 Mar 2023 22:16:10 GMT",
-            "user": {
-                "email": "customer@aa.io",
-                "firstName": "customer",
-                "id": 4
+  {
+        "avgRating": 3.0,
+        "categoryId": 2,
+        "createdAt": "Thu, 30 Mar 2023 00:00:00 GMT",
+        "description": "Until ahead sea instead.",
+        "id": 1,
+        "images": [
+            "https://i.imgur.com/G1IvGdr.jpeg",
+            "https://i.imgur.com/g29u26Y.jpeg",
+            "https://i.imgur.com/yZUUH3q.jpeg"
+        ],
+        "name": "Vine Wood Wand yes",
+        "price": 350.0,
+        "quantity": 10,
+        "reviews": [
+            {
+                "comment": "Notice beat report say.",
+                "createdAt": "Thu, 30 Mar 2023 22:16:10 GMT",
+                "id": 2,
+                "productId": 1,
+                "rating": 3,
+                "updatedAt": "Thu, 30 Mar 2023 22:16:10 GMT",
+                "user": {
+                    "email": "customer@aa.io",
+                    "firstName": "customer",
+                    "id": 4
+                },
+                "userId": 4
             },
-            "userId": 4
+            {
+                "comment": "Upon term hand understand.",
+                "createdAt": "Thu, 30 Mar 2023 22:16:10 GMT",
+                "id": 5,
+                "productId": 1,
+                "rating": 3,
+                "updatedAt": "Thu, 30 Mar 2023 22:16:10 GMT",
+                "user": {
+                    "email": "bobbie@aa.io",
+                    "firstName": "bobbie",
+                    "id": 3
+                },
+                "userId": 3
+            }
+        ],
+        "seller": {
+            "email": "demo@aa.io",
+            "firstName": "Demo",
+            "id": 1
         },
-        {
-            "comment": "Upon term hand understand.",
-            "createdAt": "Thu, 30 Mar 2023 22:16:10 GMT",
-            "id": 5,
-            "productId": 1,
-            "rating": 3,
-            "updatedAt": "Thu, 30 Mar 2023 22:16:10 GMT",
-            "user": {
-                "email": "bobbie@aa.io",
-                "firstName": "bobbie",
-                "id": 3
-            },
-            "userId": 3
-        }
-    ],
-    "seller": {
-        "email": "demo@aa.io",
-        "firstName": "Demo",
-        "id": 1
-    },
-    "updatedAt": "Thu, 30 Mar 2023 00:00:00 GMT",
-    "user_id": 1
-}
-```
+        "updatedAt": "Thu, 30 Mar 2023 00:00:00 GMT",
+        "user_id": 1
+  }
+  ```
 
-### create a new listing
+### Create new product listing
 Create and return a new product listing.
 
 * Require Authentication: true
@@ -466,14 +466,14 @@ Create and return a new product listing.
     * Content-Type: application/json
   * Body:
     ```json
-    {
+     {
        "name": "Phoenix wand",
        "description": "Product Description",
        "price": 45,
        "quantity": 10,
        "image_urls": ["https://i.imgur.com/G1IvGdr.jpeg"],
        "category_id": "1"
-    }
+     }
     ```
 
 * Successful Response
@@ -483,27 +483,27 @@ Create and return a new product listing.
   * Body:
    ```json
     {
-    "avgRating": 0,
-    "categoryId": 1,
-    "createdAt": "Thu, 30 Mar 2023 00:00:00 GMT",
-    "description": "Product Description",
-    "id": 13,
-    "images": [
-        "https://i.imgur.com/G1IvGdr.jpeg"
-    ],
-    "name": "Phoenix wand",
-    "price": 45.0,
-    "quantity": 10,
-    "reviews": [],
-    "seller": {
-        "email": "demo@aa.io",
-        "firstName": "Demo",
-        "id": 1
-    },
-    "updatedAt": "Thu, 30 Mar 2023 00:00:00 GMT",
-    "user_id": 1
-}
-```
+        "avgRating": 0,
+        "categoryId": 1,
+        "createdAt": "Thu, 30 Mar 2023 00:00:00 GMT",
+        "description": "Product Description",
+        "id": 13,
+        "images": [
+            "https://i.imgur.com/G1IvGdr.jpeg"
+        ],
+        "name": "Phoenix wand",
+        "price": 45.0,
+        "quantity": 10,
+        "reviews": [],
+        "seller": {
+            "email": "demo@aa.io",
+            "firstName": "Demo",
+            "id": 1
+        },
+        "updatedAt": "Thu, 30 Mar 2023 00:00:00 GMT",
+        "user_id": 1
+    }
+    ```
 
 ### Update product listing
 
@@ -535,27 +535,27 @@ Updates and returns an existing product.
   * Body:
    ```json
     {
-    "avgRating": 0,
-    "categoryId": 1,
-    "createdAt": "Thu, 30 Mar 2023 00:00:00 GMT",
-    "description": "Product Description",
-    "id": 13,
-    "images": [
-        "https://i.imgur.com/G1IvGdr.jpeg"
-    ],
-    "name": "Wood wand",
-    "price": 45.0,
-    "quantity": 10,
-    "reviews": [],
-    "seller": {
-        "email": "demo@aa.io",
-        "firstName": "Demo",
-        "id": 1
-    },
-    "updatedAt": "Thu, 30 Mar 2023 00:00:00 GMT",
-    "user_id": 1
-}
-```
+        "avgRating": 0,
+        "categoryId": 1,
+        "createdAt": "Thu, 30 Mar 2023 00:00:00 GMT",
+        "description": "Product Description",
+        "id": 13,
+        "images": [
+            "https://i.imgur.com/G1IvGdr.jpeg"
+        ],
+        "name": "Wood wand",
+        "price": 45.0,
+        "quantity": 10,
+        "reviews": [],
+        "seller": {
+            "email": "demo@aa.io",
+            "firstName": "Demo",
+            "id": 1
+        },
+        "updatedAt": "Thu, 30 Mar 2023 00:00:00 GMT",
+        "user_id": 1
+    }
+    ```
 
 
 ### Delete a Product
@@ -650,36 +650,35 @@ Create and add item to the shopping cart.
   * Body:
   ```json
      [
-    {
-     "id": 1,
-     "product": {
-   {
-    "avgRating": 0,
-    "categoryId": 1,
-    "createdAt": "Thu, 30 Mar 2023 00:00:00 GMT",
-    "description": "Product Description",
-    "id": 13,
-    "images": [
-        "https://i.imgur.com/G1IvGdr.jpeg"
-    ],
-    "name": "Wood wand",
-    "price": 45.0,
-    "quantity": 10,
-    "reviews": [],
-    "seller": {
-        "email": "demo@aa.io",
-        "firstName": "Demo",
-        "id": 1
-    },
-    "updatedAt": "Thu, 30 Mar 2023 00:00:00 GMT",
-    "user_id": 1
-    },
-     "product_id": 1,
-     "quantity": 2,
-     "user_id": 1
-    }
-  ]
-```
+        {
+            "id": 1,
+            "product": {
+                "avgRating": 0,
+                "categoryId": 1,
+                "createdAt": "Thu, 30 Mar 2023 00:00:00 GMT",
+                "description": "Product Description",
+                "id": 13,
+                "images": [
+                    "https://i.imgur.com/G1IvGdr.jpeg"
+                ],
+                "name": "Wood wand",
+                "price": 45.0,
+                "quantity": 10,
+                "reviews": [],
+                "seller": {
+                    "email": "demo@aa.io",
+                    "firstName": "Demo",
+                    "id": 1
+                },
+                "updatedAt": "Thu, 30 Mar 2023 00:00:00 GMT",
+                "user_id": 1
+            },
+            "product_id": 1,
+            "quantity": 2,
+            "user_id": 1
+        }
+     ]
+    ```
 
 ### Update shopping cart
 Change the quantity of items in shopping cart.
@@ -703,35 +702,33 @@ Change the quantity of items in shopping cart.
     * Content-Type: application/json
   * Body:
   ```json
-     [
-    {
-     "id": 1,
-     "product": {
-   {
-    "avgRating": 0,
-    "categoryId": 1,
-    "createdAt": "Thu, 30 Mar 2023 00:00:00 GMT",
-    "description": "Product Description",
-    "id": 13,
-    "images": [
-        "https://i.imgur.com/G1IvGdr.jpeg"
-    ],
-    "name": "Wood wand",
-    "price": 45.0,
-    "quantity": 10,
-    "reviews": [],
-    "seller": {
-        "email": "demo@aa.io",
-        "firstName": "Demo",
-        "id": 1
-    },
-    "updatedAt": "Thu, 30 Mar 2023 00:00:00 GMT",
-    "user_id": 1
-    },
-     "product_id": 1,
-     "quantity": 1,
-     "user_id": 1
-    }
-  ]
+    [
+        {
+            "id": 1,
+            "product": {
+                "avgRating": 0,
+                "categoryId": 1,
+                "createdAt": "Thu, 30 Mar 2023 00:00:00 GMT",
+                "description": "Product Description",
+                "id": 13,
+                "images": [
+                    "https://i.imgur.com/G1IvGdr.jpeg"
+                ],
+                "name": "Wood wand",
+                "price": 45.0,
+                "quantity": 10,
+                "reviews": [],
+                "seller": {
+                    "email": "demo@aa.io",
+                    "firstName": "Demo",
+                    "id": 1
+                },
+                "updatedAt": "Thu, 30 Mar 2023 00:00:00 GMT",
+                "user_id": 1
+            },
+            "product_id": 1,
+            "quantity": 2,
+            "user_id": 1
+        }
+    ]
   ```
-
