@@ -559,7 +559,6 @@ Updates and returns an existing product.
 
 
 ### Delete a Product
-
 Deletes an existing product.
 
 * Require Authentication:** true
@@ -571,9 +570,8 @@ Deletes an existing product.
 * Successful Response:**
   * Status Code:** 200
   * Headers:**
-    * `Content-Type: application/json`
+   * Content-Type: application/json
   * Body:
-
     ```json
     {
       "message": "Successfully Removed"
@@ -638,11 +636,11 @@ Create and add item to the shopping cart.
     * Content-Type: application/json
   * Body:
   ```json
-          {
-            "user_id": 1,
-            "product_id": 1,
-            "quantity": 1
-          }
+    {
+      "user_id": 1,
+      "product_id": 1,
+      "quantity": 1
+    }
   ```
 
 * Successful Response:
