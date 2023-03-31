@@ -465,16 +465,16 @@ Create and return a new product listing.
   * Headers:
     * Content-Type: application/json
   * Body:
-```json
+    ```json
     {
-    "name": "Phoenix wand",
-    "description": "Product Description",
-    "price": 45,
-    "quantity": 10,
-    "image_urls": ["https://i.imgur.com/G1IvGdr.jpeg"],
-    "category_id": "1"
-  }
-```
+       "name": "Phoenix wand",
+       "description": "Product Description",
+       "price": 45,
+       "quantity": 10,
+       "image_urls": ["https://i.imgur.com/G1IvGdr.jpeg"],
+       "category_id": "1"
+    }
+    ```
 
 * Successful Response
   * Status Code: 201
