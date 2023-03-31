@@ -693,8 +693,8 @@ Change the quantity of items in shopping cart.
             "user_id": 1,
             "product_id": 1,
             "quantity": 1
-   }
-   ```
+  }
+  ```
 
 * Successful Response:
   * Status Code: 201
