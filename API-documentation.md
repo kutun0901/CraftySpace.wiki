@@ -465,7 +465,7 @@ Create and return a new product listing.
   * Headers:
     * Content-Type: application/json
   * Body:
-  ```json
+```json
     {
     "name": "Phoenix wand",
     "description": "Product Description",
@@ -474,7 +474,7 @@ Create and return a new product listing.
     "image_urls": ["https://i.imgur.com/G1IvGdr.jpeg"],
     "category_id": "1"
   }
-  ```
+```
 
 * Successful Response
   * Status Code: 201
@@ -517,7 +517,7 @@ Updates and returns an existing product.
   * Headers:
     * Content-Type: application/json
   * Body:
-  ```json
+```json
   {
     "name": "Wood wand",
     "description": "Product Description",
@@ -526,7 +526,7 @@ Updates and returns an existing product.
     "image_urls": ["https://i.imgur.com/G1IvGdr.jpeg"],
     "category_id": "1"
   }
-  ```
+```
 
 * Successful Response
   * Status Code: 200
@@ -571,11 +571,11 @@ Delete an existing product.
   * Headers:
     * Content-Type: application/json
   * Body:
-```json
+   ```json
    {
     "message": "Successfully Removed",
    }
-```
+   ```
 
 ## Shopping cart
 
