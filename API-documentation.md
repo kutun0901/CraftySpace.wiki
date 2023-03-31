@@ -652,7 +652,7 @@ Create and add item to the shopping cart.
     {
      "id": 1,
      "product": {
-{
+   {
     "avgRating": 0,
     "categoryId": 1,
     "createdAt": "Thu, 30 Mar 2023 00:00:00 GMT",
