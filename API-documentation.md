@@ -571,11 +571,11 @@ Delete an existing product.
   * Headers:
     * Content-Type: application/json
   * Body:
-  ```json
-  {
+```json
+   {
     "message": "Successfully Removed",
-  }
-  ```
+   }
+```
 
 ## Shopping cart
 
