@@ -678,6 +678,7 @@ Create and add item to the shopping cart.
      "user_id": 1
     }
   ]
+```
 
 ### Update shopping cart
 Change the quantity of items in shopping cart.
@@ -731,4 +732,5 @@ Change the quantity of items in shopping cart.
      "user_id": 1
     }
   ]
+```
 
