@@ -592,12 +592,12 @@ Delete an existing product.
   * Headers:
     * Content-Type: application/json
   * Body:
-  ```json
-  [
+```json
+     [
     {
      "id": 1,
      "product": {
-{
+   {
     "avgRating": 0,
     "categoryId": 1,
     "createdAt": "Thu, 30 Mar 2023 00:00:00 GMT",
@@ -619,7 +619,7 @@ Delete an existing product.
     "user_id": 1
     },
      "product_id": 1,
-     "quantity": 10,
+     "quantity": 2,
      "user_id": 1
     }
   ]
@@ -706,7 +706,7 @@ Change the quantity of items in shopping cart.
     {
      "id": 1,
      "product": {
-{
+   {
     "avgRating": 0,
     "categoryId": 1,
     "createdAt": "Thu, 30 Mar 2023 00:00:00 GMT",
