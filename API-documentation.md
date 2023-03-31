@@ -557,25 +557,28 @@ Updates and returns an existing product.
 }
 ```
 
-### Delete a product
-Delete an existing product.
 
-* Require Authentication: true
-* Require proper authorization: User must be the owner of the product.
+### Delete a Product
+
+Deletes an existing product.
+
+* Require Authentication:** true
+* Require Proper Authorization:** User must be the owner of the product.
   * Method: DELETE
-  * URL: /api/products/:productId
+  * URL: `/api/products/:productId`
   * Body: none
 
-* Successful Response
-  * Status Code: 200
-  * Headers:
-    * Content-Type: application/json
+* Successful Response:**
+  * Status Code:** 200
+  * Headers:**
+    * `Content-Type: application/json`
   * Body:
-   ```json
-   {
-    "message": "Successfully Removed",
-   }
-   ```
+
+    ```json
+    {
+      "message": "Successfully Removed"
+    }
+    ``` 
 
 ## Shopping cart
 
